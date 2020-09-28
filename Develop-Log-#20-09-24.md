@@ -1,0 +1,2 @@
+- Add a button in NNStreamerActivity to connect with SettingActivity
+- Test a loading page
