@@ -1,0 +1,3 @@
+- First pull request success
+- Creating a document for pull request and fork synchronization
+- MainActivity and SettingActivity are being specified.
