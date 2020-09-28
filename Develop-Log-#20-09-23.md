@@ -1,0 +1,3 @@
+- Distributing the roles of team members after meetings with mentor.
+- Learning about how to use pipe-line.
+- All members build the application 'nnstreamer-ssd' and check the app is working in one's phone.
