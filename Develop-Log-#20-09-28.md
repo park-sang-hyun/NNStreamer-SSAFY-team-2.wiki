@@ -1,3 +1,3 @@
-- Full request of NNstreamer-ssd-autocapture folder
+- Full request after configuration in NNstreamer-sd-autocapture folder
 - Creating a document for pull request and fork synchronization
 - Completion of the NNStreamerActivity Design
