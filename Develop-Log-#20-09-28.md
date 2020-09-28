@@ -1,3 +1,3 @@
-- First pull request success
+- Full request of NNstreamer-ssd-autocapture folder
 - Creating a document for pull request and fork synchronization
 - Completion of the NNStreamerActivity Design
