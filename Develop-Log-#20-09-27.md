@@ -1,0 +1,2 @@
+- Attempted through trial and error with pull request
+- Working on mainActivity and SettingActivity of the application
