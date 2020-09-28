@@ -1,2 +1,2 @@
 - Attempted through trial and error with pull request
-- Working on NNStremerActivity and SettingActivity of the application
+- Working on NNStreamerActivity and SettingActivity of the application
