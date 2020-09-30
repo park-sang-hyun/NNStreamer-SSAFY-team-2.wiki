@@ -1,0 +1,1 @@
+- Understand the nnstreamer-ex.cpp file and find where to print the label name
