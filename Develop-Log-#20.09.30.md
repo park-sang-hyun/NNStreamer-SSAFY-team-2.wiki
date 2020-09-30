@@ -1,1 +1,2 @@
 - Understand the nnstreamer-ex.cpp file and find where to print the label name
+- Delete detection line and delete label's name
