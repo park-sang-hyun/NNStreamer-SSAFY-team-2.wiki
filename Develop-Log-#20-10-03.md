@@ -1,0 +1,2 @@
+- Rotate the real-time picture by 90 degrees
+- Create buttons to select manual and auto-shoot modes
