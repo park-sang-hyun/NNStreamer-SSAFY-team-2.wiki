@@ -1,0 +1,4 @@
+- Complete page design shown on Android
+- Implementing Automatic Photography Functions
+- Producing presentation ppt
+- Updating README.md files
