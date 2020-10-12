@@ -1,0 +1,2 @@
+- Once executed in autocapture mode, there is an error that cannot be automatically filmed from the second time, so check and fix it.
+- Design additional functions in detail after meeting
